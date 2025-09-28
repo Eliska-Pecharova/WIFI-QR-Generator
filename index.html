@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Wi-Fi QR generator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Wi-Fi QR generator</h1>
+
+      <div class="horizontal">
+        <div class="form">
+          <input
+            type="text"
+            id="ssid"
+            placeholder="The name of the network (SSID)"
+          />
+          <input type="text" id="password" placeholder="Password" />
+          <select id="encryption">
+            <option value="WPA">WPA/WPA2</option>
+            <option value="WEP">WEP</option>
+            <option value="nopass">No password</option>
+          </select>
+        </div>
+
+        <div class="preview">
+          <h2>QR code preview</h2>
+          <canvas id="qrcode"></canvas>
+        </div>
+      </div>
+
+      <div class="print-area">
+        <button id="print">Print</button>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
